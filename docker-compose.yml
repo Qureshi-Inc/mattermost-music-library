@@ -11,7 +11,7 @@ services:
     restart: unless-stopped
 
   jellyfin:
-    image: linuxserver/jellyfin
+    image: linuxserver/jellyfin:version-12.4ubu2604
     expose:
       - "8096"
     # Intel Alder Lake iGPU passthrough for hardware transcoding (QSV/VAAPI).
